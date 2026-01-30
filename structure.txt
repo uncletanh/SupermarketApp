@@ -1,0 +1,37 @@
+SupermarketApp/
+├── CMakeLists.txt           # Cấu hình build
+├── data/                    # Giả lập Database
+│   ├── products.txt
+│   ├── accounts.txt
+│   └── bills.txt
+├── include/                 # (Header files .h) - "Bản vẽ thiết kế"
+│   ├── config/              # Các cấu hình chung (Constants, Enums)
+│   │   └── AppConfig.h
+│   ├── models/              # [MODEL] Các thực thể dữ liệu
+│   │   ├── Product.h
+│   │   ├── Food.h
+│   │   ├── Electronic.h
+│   │   ├── Account.h
+│   │   └── Bill.h
+│   ├── dao/                 # [REPOSITORY] Đọc ghi dữ liệu
+│   │   ├── ProductDAO.h     # Đọc/ghi file products.txt
+│   │   ├── AccountDAO.h     # Đọc/ghi file accounts.txt
+│   │   └── FileHelper.h     # Class hỗ trợ mở/đóng file chung
+│   ├── services/            # [SERVICE] Logic nghiệp vụ
+│   │   ├── ProductService.h # Logic thêm sửa xóa, check tồn kho
+│   │   ├── AuthService.h    # Logic đăng nhập, phân quyền
+│   │   └── PaymentService.h # Logic tính tiền hóa đơn
+│   └── ui/                  # [CONTROLLER] Giao diện console
+│       ├── MainMenu.h       # Menu chính
+│       ├── ProductView.h    # Menu quản lý sản phẩm
+│       └── LoginView.h      # Màn hình đăng nhập
+├── src/                     # (Source files .cpp) - "Thi công"
+│   ├── models/              # (Cài đặt các hàm trong model)
+│   ├── dao/                 # (Code xử lý file stream fstream)
+│   ├── services/            # (Code logic if/else, for loop)
+│   ├── ui/                  # (Code cin/cout, switch case)
+│   └── main.cpp             # Entry point (chỉ gọi UI)
+└── utils/                   # Các hàm tiện ích dùng chung
+    ├── Date.h
+    ├── Date.cpp
+    └── StringUtils.h        # Hàm cắt chuỗi, chuẩn hóa tên...

@@ -1,0 +1,8 @@
+//
+// Created by tiena on 1/30/2026.
+//
+
+#ifndef SUPERMARKETAPP_PRODUCTDAO_H
+#define SUPERMARKETAPP_PRODUCTDAO_H
+
+#endif //SUPERMARKETAPP_PRODUCTDAO_H

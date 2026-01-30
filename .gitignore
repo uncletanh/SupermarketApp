@@ -1,0 +1,28 @@
+# Prerequisites
+*.d
+*.obj
+*.exe
+*.o
+*.a
+*.lib
+*.so
+*.dll
+*.ncb
+*.sdf
+*.suo
+*.pdb
+*.idb
+.DS_Store
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+/build/
+
+# IDE specific (VS Code, Visual Studio)
+.vscode/
+.idea/
+*.user
+*.swp

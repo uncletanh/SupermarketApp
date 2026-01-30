@@ -1,0 +1,8 @@
+//
+// Created by tiena on 1/30/2026.
+//
+
+#ifndef SUPERMARKETAPP_ACCOUNT_H
+#define SUPERMARKETAPP_ACCOUNT_H
+
+#endif //SUPERMARKETAPP_ACCOUNT_H
